@@ -1,6 +1,6 @@
 # Testing Craft & Skills
 
-214 posts from *A Seasoned Tester's Crystal Ball* (2009-10-11 – 2026-08-28).
+217 posts from *A Seasoned Tester's Crystal Ball* (2009-10-11 – 2026-12-15).
 
 | Date | Post | Labels |
 |---|---|---|
@@ -218,3 +218,6 @@
 | 2026-03-09 | [Why would I even want to generate test cases with AI?](./2026-03-09-why-would-i-even-want-to-generate-test.md) |  |
 | 2026-07-29 | [Capture the Bugs - Feedback on learning how to test](./2026-07-29-capture-bugs-feedback-on-learning-how.md) |  |
 | 2026-08-28 | [Breaking what you thought you knew about testing in 30 minutes](./2026-08-28-breaking-what-you-thought-you-knew.md) |  |
+| 2026-09-28 | [Distance from fixes impacts value of same testing](./2026-09-28-distance-from-fixes-impacts-value-of.md) |  |
+| 2026-10-19 | [Ideation and oracles - where AI does better than testers](./2026-10-19-ideation-and-oracles-where-ai-does.md) |  |
+| 2026-12-15 | [How far left can you shift - testing before the RFP goes out](./2026-12-15-how-far-left-can-you-shift-testing.md) |  |

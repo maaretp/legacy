@@ -7,17 +7,17 @@ by Maaret Pyhäjärvi — <https://visible-quality.blogspot.com>.
 
 | | |
 |---|---|
-| **Last ingested** | **2026-08-28** |
+| **Last ingested** | **2026-12-23** |
 | **Source** | https://visible-quality.blogspot.com (Blogger post feed, full content) |
-| **Method** | `playwright-cli` — feed pages fetched through a real browser; every in-post image downloaded via `playwright-cli` network capture |
-| **Posts** | 952 |
-| **Date range** | 2009-05-08 → 2026-08-28 |
-| **Images** | 438 downloaded into [`_images/`](./_images/); 3 originals no longer reachable (LinkedIn CDN, a dead domain, a Mastodon emoji) are left as their original remote URLs |
+| **Method** | First ingest 2026-08-28 with `playwright-cli`; refreshed since with [`fetch_posts.py`](./fetch_posts.py) (Blogger JSON feed via `curl`, stdlib HTML→Markdown, new images downloaded) |
+| **Posts** | 958 |
+| **Date range** | 2009-05-08 → 2026-12-18 |
+| **Images** | 450 downloaded into [`_images/`](./_images/); 3 originals no longer reachable (LinkedIn CDN, a dead domain, a Mastodon emoji) are left as their original remote URLs |
 
 Every in-post `<img>` was rewritten to `../_images/<file>`; `<a>` links that
 pointed straight at a now-local image were rewritten too. `data:` image URIs
-were left inline. To refresh this archive, re-run the ingestion and update the
-date above.
+were left inline. To refresh this archive, run `python3 fetch_posts.py` — it adds only posts
+not yet here, then rebuilds the theme indexes and the counts and date above.
 
 ## Structure
 
@@ -47,12 +47,12 @@ The original post URL is kept in every file.
 | [Leadership & Management](./leadership-and-management/) | 17 | Management, coaching and mentoring, quality coaching, strategy and metrics. |
 | [Community, Diversity & Voice](./community-diversity-and-voice/) | 13 | Gender and diversity in tech, psychological safety, speaking up, being heard. |
 | [Agile, Teams & Process](./agile-teams-and-process/) | 74 | Scrum, definition of done, cross-functional teams, ways of working, retrospectives, community. |
-| [Testing Craft & Skills](./testing-craft-and-skills/) | 214 | Bugs and bug reporting, test strategy, quality thinking, skills and learning the craft. |
-| [General & Reflections](./general-and-reflections/) | 261 | Experience reports and opinion pieces that don't sit under one narrow theme. |
+| [Testing Craft & Skills](./testing-craft-and-skills/) | 217 | Bugs and bug reporting, test strategy, quality thinking, skills and learning the craft. |
+| [General & Reflections](./general-and-reflections/) | 264 | Experience reports and opinion pieces that don't sit under one narrow theme. |
 
 ### How posts were assigned
 
-Blogger labels exist on only ~338 of the 952 posts
+Blogger labels exist on only ~338 of the 958 posts
 (11 distinct labels), so themes were derived primarily from the **post title**
 (keyword rules), falling back to the Blogger label, and finally to **General & Reflections**
 for posts that matched nothing specific. Each post lives in exactly one theme folder.

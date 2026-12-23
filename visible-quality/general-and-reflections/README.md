@@ -1,6 +1,6 @@
 # General & Reflections
 
-261 posts from *A Seasoned Tester's Crystal Ball* (2010-09-28 – 2026-07-30).
+264 posts from *A Seasoned Tester's Crystal Ball* (2010-09-28 – 2026-12-18).
 
 | Date | Post | Labels |
 |---|---|---|
@@ -265,3 +265,6 @@
 | 2026-06-24 | [Faking plans is easier than fighting plans](./2026-06-24-faking-plans-is-easier-than-fighting.md) |  |
 | 2026-07-28 | [How can our employees find information faster?](./2026-07-28-how-can-our-employees-find-information.md) |  |
 | 2026-07-30 | [Comparing Blue, Yellow, Red, Pink and Purple - How are they Different](./2026-07-30-comparing-blue-yellow-red-pink-and.md) |  |
+| 2026-09-17 | [Competition against the time](./2026-09-17-competition-against-time.md) |  |
+| 2026-10-05 | [Filling the Gaps](./2026-10-05-filling-gaps.md) |  |
+| 2026-12-18 | [Blogging behind calendar doors](./2026-12-18-blogging-behind-calendar-doors.md) |  |
